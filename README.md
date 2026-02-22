@@ -1,5 +1,5 @@
 [Uploading DataSet.xlsx…]()
-# Credit Risk & Loan Eligibility Analysis (Advanced Excel)
+# Advanced Excel Credit Risk Assessment & Loan Portfolio Engine
 
 ## Project Overview
 This project evaluates financial risk for a lending institution. Using a dataset of over 1,000 loan applicants, I built an automated system to determine eligibility based on credit history.
